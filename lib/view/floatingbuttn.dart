@@ -17,7 +17,7 @@ class _floatingState extends State<floating> {
       body: Center(
         child: TextButton(onPressed: (){
           Get.back();
-        }, child: Text("back"))
+        }, child: Text("backk"))
       ),
     );
   }

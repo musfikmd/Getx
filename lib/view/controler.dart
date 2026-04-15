@@ -6,6 +6,6 @@ class CounterController extends GetxController{
     counter.value++;
   }
   Decreament(){
-    counter.value--;
+     counter.value--;
   }
 }

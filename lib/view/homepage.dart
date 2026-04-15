@@ -19,7 +19,7 @@ class _HomepageState extends State<Homepages> {
     return Scaffold(
 
       appBar: AppBar(
-        title:Text("Getx practice") ,
+        title:Text("Getx practices") ,
       ),
        body:Column(
          mainAxisAlignment: MainAxisAlignment.center,
